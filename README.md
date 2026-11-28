@@ -2,7 +2,7 @@ INFORMATICA GENERAL
 CAT.: DRELICHMAN
 2026
 
-"TITULO"
+"XUL SOLAR"
 
 Integrantes:
 Pablo Osuna Vargas
