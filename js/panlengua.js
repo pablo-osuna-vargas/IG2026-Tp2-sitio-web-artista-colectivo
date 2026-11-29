@@ -6,11 +6,11 @@ const palabras = {
             TO: "más",
             TU: "mucho",
 
-            RRA: "actuar",
-            RRE: "intercambiar",
-            RRI: "hacer",
-            RRO: "moverse",
-            RRU: "deshacer"
+            RA: "actuar",
+            RE: "intercambiar",
+            RI: "hacer",
+            RO: "moverse",
+            RU: "deshacer"
 
         };
 
