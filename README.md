@@ -469,3 +469,27 @@ panajedrez- v2.6 - Implementación Responsive
 # Queda terminar de estilizar la constelación con el agregado de numeros y signos para una mejor correlación temática, como también la implementación de una paleta de 12 colores paralelos a los números signos y sonidos
 
 -------------------------------------------------------------------------------------------
+
+
+
+======================================================
+PANMUNDO.html (Neocriollo y Panlengua)
+======================================================
+### Síntesis conceptual del trabajo de Xul Solar con el Lenguaje
+
+## Interacción básica de creación de sílabas y palabras con "Select" de consonantes y vocales
+
+## Link a Panajedrez (app interactiva audiovisual)
+
+## Link a paginas con info general sobre:
+Neocriollo
+Panlengua
+
+
+Mejoras a implementar:
+-"title" a cada elemento traduciendo las palabras clave del sitio a la Panlengua
+
+-mejora del layout de tablero de Panajedrez y renderizado de Constelación (responsive) con signos zodiacales y mejora de librería de sonido (fx y filtros, etc)
+
+-links de regreso o submenues en cada página del sitio
+-----------------------------------------------------------------------------------------
