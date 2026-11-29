@@ -12,6 +12,18 @@ const palabras = {
             RO: "moverse",
             RU: "deshacer"
 
+            MA: "madre",
+            ME: "a mí",
+            MI: "mío",
+            MO: "mover",
+            MU: "mucho",
+
+            PA: "padre",
+            PE: "pero",
+            PI: "infinito",
+            PO: "por",
+            PU: "apocado",
+            
         };
 
         const consonante = document.getElementById("consonante");

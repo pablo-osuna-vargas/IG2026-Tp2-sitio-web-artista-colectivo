@@ -30,7 +30,7 @@
                       <li class="nav-item"><a class="nav-link" href="bio.html">Bio</a></li>
 <!--                  <li class="nav-item"><a class="nav-link" href="#">Galería</a></li> -->
                       <li class="nav-item fs-3"><a class="nav-link" href="index.html">Xul Solar</a></li>
-                      <li class="nav-item"><a class="nav-link" href="panlengua.html">Panmundo</a></li>
+                      <li class="nav-item"><a class="nav-link" href="panmundo.html">Panmundo</a></li>
                     </ul>
                   </div>
 
@@ -48,16 +48,16 @@
                         <div class="card p-3 my-3">
                             <h4 class="card-title text-center my-4">Hoja de ruta</h4>
 
-                            <div class="card-body text-center p-0">
+                            <div class="card-body text-center px-5">
                                 <ul class="mb-3 list-group p-3">
                                     <li class="list-group-item list-group-item-primary">FICHAS = CONSONANTES</li>
                                     <li class="list-group-item list-group-item-muted">CASILLAS = VOCALES</li>
                                 </ul>
 
                                 <ul class="mb-3 list-group text-center">
-                                    <li class="list-group-item list-group-item-primary">Crear "Emisión" --> Arrastre o click una Consonante hacia una casilla</li>
-                                    <li class="list-group-item list-group-item-warning">Signo = 1 o más Emisiones</li>
-                                    <li class="list-group-item list-group-item-muted">Poema = 1 o más Signos</li>
+                                    <li class="list-group-item list-group-item-info">Crear "Emisión" --> Arrastre o click una Consonante hacia una casilla</li>
+                                    <li class="list-group-item list-group-item-danger">Signo = 1 o más Emisiones</li>
+                                    <li class="list-group-item list-group-item-warning">Poema = 1 o más Signos</li>
                                     <li class="list-group-item text-light bg-dark">Una vez creado el Pan-poema el número 13 revelará la Obra Total</li>
                                     <li class="list-group-item list-group-item-light">Cliquea en "Recrear Cosmos" para reiniciar el Panmundo</li>
                                 </ul>
@@ -86,7 +86,7 @@
                                 <!-- FICHAS -->
                                     <div class="card p-1 mb-1 text-center">
                                         <h2 class="card-title text-center">Fichas</h2>
-                                        <div id="fichas" class="card-body"></div>            
+                                        <div id="fichas" class="card-body d-flex flex-wrap justify-content-center gap-1"></div>
                                     </div>
 
 
@@ -112,14 +112,14 @@
                                         
                                         <div class="card-body text-center p-0">
                                             <p id="signoActual" class="h5 mb-3"></p>
-                                            <button id="btnCerrar" class="btn btn-secondary">Crear Signo</button>
+                                            <button id="btnCerrar" class="btn btn-danger">Crear Signo</button>
                                         </div>
                                     </div>
 
 
                                 <!-- VISOR POEMA -->
                                     <div class="card p-3 mb-3 h-33">
-                                        <div id="poema" class="card p-3 mb-3">
+                                        <div id="poema" class="card p-3 mb-3 bg-warning">
                                             <h2 class="card-title text-center m-0">Poema</h2>
                                             <div id="obra" class="card-body p-0"></div>
                                         </div>

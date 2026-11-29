@@ -80,7 +80,7 @@ function crearTablero() {
 
     for (let col = 0; col < 12; col++) { 
         let boton = document.createElement("button"); 
-        boton.className = "col-1 btn btn-sm btn-outline-secondary text-center casilla"; // agrega una clase "btn-sm" para mobile first: hace el mismo boton pero "clase pequeña"
+        boton.className = "col-1 btn btn-sm btn-light border border-secondary text-center casilla"; // agrega una clase "btn-sm" para mobile first: hace el mismo boton pero "clase pequeña"
         boton.textContent = vocales[col];
 
         let indiceGlobal = (fila * 12) + col;
@@ -135,7 +135,7 @@ function crearFichas() {
     for(let i = 0; i < consonantes.length; i++) {
         let ficha = document.createElement("button");
         ficha.textContent = consonantes[i];
-        ficha.className = "btn btn-outline-primary";
+        ficha.className = "btn btn-light border border-primary rounded-pill shadow-sm fw-bold fs-4 px-3 py-2";
  
         // drag & drop
         ficha.setAttribute("draggable", "true"); // Atributo HTML obligatorio de arrastrar 
