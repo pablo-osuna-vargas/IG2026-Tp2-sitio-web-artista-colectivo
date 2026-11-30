@@ -1,0 +1,9 @@
+.card-carrousel{
+    min-width:260px;
+}
+
+@media (min-width: 768px){
+    .card-carrousel{
+        min-width:85%;
+    }
+}
