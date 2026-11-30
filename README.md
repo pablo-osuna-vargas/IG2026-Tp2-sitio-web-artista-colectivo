@@ -39,7 +39,7 @@ https://pablo-osuna-vargas.github.io/IG2026-Tp2-sitio-web-artista-colectivo/
 
 ### Documentación
 
-https://docs.google.com/document/d/1GRN6iMmhBZzL49dzKf2yuLlVu2Zztm-UaU-iU1GOlkA/edit?usp=sharing
+https://drive.google.com/file/d/1W6N2wABytEuMSF_GKdoUwKzQC9oZaGRN/view?usp=drive_link
 
 
 
