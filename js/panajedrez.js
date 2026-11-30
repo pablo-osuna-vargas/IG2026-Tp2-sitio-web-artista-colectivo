@@ -27,7 +27,9 @@ let tablero = [];
 // ========================
 // DOM
 // ========================
+const intro = document.querySelector("#intro");
 const reglas = document.querySelector("#reglas");
+const btnEntrar = document.querySelector("#btnEntrar");
 const btnCrearCosmos = document.querySelector("#btnCrearCosmos");
 
 const header = document.querySelector("header");
@@ -430,6 +432,12 @@ function reproducirMelodiaObra() {
 // ========================
 // EVENTOS
 // ========================
+btnEntrar.addEventListener("click", function() { 
+    intro.classList.add("d-none");
+    reglas.classList.remove("d-none");
+    reglas.classList.add("d-flex"); 
+});
+
 btnCrearCosmos.addEventListener("click", function() { 
     reglas.classList.add("d-none"); 
     interfaz.classList.remove("d-none"); 
