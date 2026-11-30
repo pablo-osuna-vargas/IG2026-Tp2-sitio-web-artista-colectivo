@@ -1,0 +1,31 @@
+body {
+  background-color: #fff8dc;
+}
+h1,h2{
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 386;
+  font-style: normal;
+}
+nav{
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 386;
+  font-style: normal;}
+p{
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 426;
+  font-style: normal;
+}
+.btn-saber{
+  background-color: #c0392b;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.btn-saber:hover {
+  background-color: #a53125;
+  color: #fff;
+  text-decoration: none;
+}
